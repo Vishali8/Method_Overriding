@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Method_Overriding", "Method_Overriding\Method_Overriding.csproj", "{B66E9454-63E0-4EAC-8937-2CDE7E5DCD12}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B66E9454-63E0-4EAC-8937-2CDE7E5DCD12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B66E9454-63E0-4EAC-8937-2CDE7E5DCD12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B66E9454-63E0-4EAC-8937-2CDE7E5DCD12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B66E9454-63E0-4EAC-8937-2CDE7E5DCD12}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8A4F5845-FF0F-4C21-A68B-82683248C557}
+	EndGlobalSection
+EndGlobal
